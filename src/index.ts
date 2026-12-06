@@ -7,5 +7,4 @@ export { default as DarkLoginForm } from './components/DarkLoginForm/DarkLoginFo
 export { default as DarkRegisterForm } from './components/DarkRegisterForm/DarkRegisterForm.vue';
 export { default as NeoTokyoGrid } from './components/NeoTokyoGrid/NeoTokyoGrid.vue';
 
-// Exportamos también el cliente de Supabase configurado
 export { supabase } from './supabase';
